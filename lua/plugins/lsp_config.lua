@@ -21,6 +21,7 @@ lazy_init('lua', 'lua_ls')
 lazy_init('zig', 'zls')
 lazy_init('rust', 'rust_analyzer')
 lazy_init('python', 'basedpyright')
+lazy_init({'c', 'cpp', 'objc', 'objcpp'}, 'clangd')
 
 vim.api.nvim_create_autocmd('LspAttach', {
 	callback = function(ev)
