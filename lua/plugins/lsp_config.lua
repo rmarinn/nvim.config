@@ -19,6 +19,7 @@ end
 
 lazy_init('lua', 'lua_ls')
 lazy_init('zig', 'zls')
+lazy_init('nix', 'nixd')
 lazy_init('rust', 'rust_analyzer')
 lazy_init('python', 'basedpyright')
 lazy_init({'c', 'cpp', 'objc', 'objcpp'}, 'clangd')
