@@ -56,5 +56,5 @@ vim.keymap.set('n', '<leader>sz', function()
 		print('Error: Could not find zig std_dir')
 	end
 
-	builtin.find_files({ cwd = zig_std_dir })
+	builtin.live_grep({ cwd = zig_std_dir })
 end, { desc = 'Telescope zig std' })
