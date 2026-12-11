@@ -23,6 +23,9 @@ lazy_init('nix', 'nixd')
 lazy_init('rust', 'rust_analyzer')
 lazy_init('python', 'basedpyright')
 lazy_init({'c', 'cpp', 'objc', 'objcpp'}, 'clangd')
+lazy_init({'html'}, 'superhtml')
+lazy_init({'html'}, 'emmet')
+lazy_init({'javascript', 'typescript'}, 'typescript_language_server')
 
 vim.api.nvim_create_autocmd('LspAttach', {
 	callback = function(ev)
